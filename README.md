@@ -1,1 +1,1 @@
-<img src="https://count.getloli.com/@ShingWong08?theme=booru-lewd&padding=4&pixelated=1&darkmode=auto" width="40%">
+![visitors](https://counter.creative8981.eu.org/@ShingWong08?theme=pjsk-matsuri)
